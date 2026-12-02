@@ -89,6 +89,18 @@
       "btn": "",
       "soldout": false,
       "soldoutText": ""
+    },
+    {
+      "name": "turbo ozempic",
+      "category": "прочее",
+      "price": "1800",
+      "desc": "",
+      "composition": "",
+      "usage": "",
+      "link": "https://ozon.ru/t/MCKJmoI",
+      "btn": "",
+      "soldout": false,
+      "soldoutText": ""
     }
   ]
 }
